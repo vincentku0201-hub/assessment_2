@@ -1,0 +1,9 @@
+order_id,member_id,region,category,revenue,cost,status
+ORD-101,M01,Hong Kong,Electronics,1200.0,800.0,Completed
+ORD-102,M02,Kowloon,Books,150.5,90.0,Completed
+ORD-103,M01,Hong Kong,Clothing,635.0,120.0,Completed
+ORD-104,M03,New Territories,Electronics,2500.0,1600.0,Returned
+ORD-105,M04,Kowloon,Books,80.0,50.0,Completed
+ORD-106,M02,Hong Kong,Electronics,950.0,600.0,Completed
+ORD-107,M05,New Territories,Clothing,320.0,200.0,Completed
+ORD-108,M01,Kowloon,Books,635.0,70.0,Completed
